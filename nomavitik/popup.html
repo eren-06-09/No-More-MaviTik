@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>No Verified Tweets</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <div class="title">No Verified Tweets</div>
+        <div id="status" class="status">Yükleniyor…</div>
+      </div>
+
+      <div class="row">
+        <div class="label">
+          <div class="label-main">Filtre</div>
+          <div class="label-sub">Onaylı hesap tweetlerini blurla / yönet</div>
+        </div>
+
+        <label class="switch">
+          <input id="toggle" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row" style="margin-top: 10px;">
+        <div class="label">
+          <div class="label-main">Loş tema</div>
+          <div class="label-sub">Web’de “Dim” görünümünü taklit eder</div>
+        </div>
+
+        <label class="switch">
+          <input id="dimToggle" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <hr class="sep" />
+
+      <div class="lists">
+        <div class="list-block">
+          <div class="list-title">Whitelist</div>
+          <div class="list-sub">Bu hesapların onaylı tweetleri normal görünür.</div>
+
+          <div class="add-row">
+            <input id="wlInput" placeholder="@kullaniciadi" />
+            <button id="wlAdd" class="btn">Ekle</button>
+          </div>
+
+          <div id="wlList" class="chips"></div>
+        </div>
+
+        <div class="list-block">
+          <div class="list-title">Blacklist</div>
+          <div class="list-sub">Bu hesapların onaylı tweetleri tamamen kaldırılır.</div>
+
+          <div class="add-row">
+            <input id="blInput" placeholder="@kullaniciadi" />
+            <button id="blAdd" class="btn danger">Ekle</button>
+          </div>
+
+          <div id="blList" class="chips"></div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span class="hint">X / Twitter timeline üzerinde çalışır</span>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
